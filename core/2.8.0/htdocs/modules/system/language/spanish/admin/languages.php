@@ -1,8 +1,8 @@
 <?php
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Bandera (opcional)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Marca automática (según el idioma)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Se asigna una bandera automáticamente. Elija un PNG local entre imágenes/banderas para anularlo, o borre el nombre del archivo para restaurar la elección automática.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Bandera automática (según el idioma)');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Se asigna una bandera automáticamente. Elija otra de images/flags, o la bandera automática para volver a ella.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Descargar resultados');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Descargado e instalado');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'ZIP enviado al navegador (no instalado)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Archivos fuente %d actualizados. Co
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Vista previa del código');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Filtrar por nombre o código de idioma');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Seleccionado (incluidas filas ocultas):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Mostrar a los visitantes nuevos el idioma de su navegador, si está habilitado aquí');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'De lo contrario, los visitantes nuevos ven el idioma predeterminado. El bloque de idioma y el idioma del perfil de usuario siempre tienen prioridad.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Purgar caché de traducción');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Actualizar las traducciones después de las ediciones manuales. También borra todo el caché de salida de Smarty renderizado.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Se borraron las cachés de traducción y de salida de Smarty renderizadas.');
