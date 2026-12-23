@@ -138,3 +138,21 @@ define('_US_DESCRIPTIONMAX', 'Longitud máxima: %s');
 
 // XOOPS 2.7.3
 define('_US_SURETOLOGOUT', '¿Está seguro de que desea cerrar sesión?');
+
+// ---- scaffolded for [spanish] from english/htdocs/language/english/user.php ----
+define('_US_PWDBADCHAR', 'La contraseña contiene un carácter que no se puede utilizar.');
+define('_US_PWDTOOLONG', 'La contraseña supera la longitud máxima.');
+define('_US_FORGETDEVICES', 'Olvidar dispositivos recordados');
+define('_US_FORGETDEVICES_CONFIRM', '¿Evitar que todos los dispositivos que recuerdan esta cuenta inicien sesión automáticamente? Cada uno pedirá su contraseña la próxima vez. Las sesiones ya abiertas en otros dispositivos seguirán abiertas hasta que terminen; cambie su contraseña para cerrarlas también.');
+define('_US_FORGETDEVICES_DONE', 'Se han olvidado sus dispositivos recordados. Cada uno pedirá su contraseña la próxima vez.');
+define('_US_FORGETDEVICES_FAILED', 'No se pudieron olvidar sus dispositivos recordados. Inténtelo de nuevo más tarde.');
+define('_US_REMEMBER_NOT_CLEARED', 'No se pudo borrar en el servidor un inicio de sesión recordado en este dispositivo. Su propietario puede detenerlo con «Olvidar dispositivos recordados» en la configuración de su cuenta.');
+define('_US_LOGOUT_UNCONFIRMED', 'Este dispositivo ha cerrado sesión, pero el sitio no pudo confirmar que se cancelara su inicio de sesión recordado. Si cree que la cookie fue copiada, use «Olvidar dispositivos recordados» o cambie su contraseña.');
+define('_US_REMEMBER_NOT_SAVED', 'Ha iniciado sesión, pero no se pudo recordar este dispositivo. Se le pedirá su contraseña la próxima vez.');
+
+// XOOPS 2.8.0
+define('_US_GROUP_ADMIN', 'Administradores');
+define('_US_GROUP_USERS', 'Usuarios Registrados');
+define('_US_GROUP_ANONYMOUS', 'Usuarios Anónimos');
+define('_US_LANGUAGE', 'Idioma');
+define('_US_LANGUAGE_DESC', 'Selecciona el idioma utilizado para tu cuenta.');

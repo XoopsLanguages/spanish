@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'Grupo desconocido');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'No existe ese usuario');
+
+// ---- scaffolded for [spanish] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'La dirección de correo electrónico no es válida');

@@ -60,3 +60,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'registro(s)');
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>Puedes realizar un mantenimiento simple de tu instalación de XOOPS: limpiar tu caché y la tabla de sesiones, y realizar el mantenimiento de tus tablas</li>
 </ul>');
+
+// ---- scaffolded for [spanish] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'No se pudo crear o proteger el directorio de volcado, por lo que no se escribió ningún volcado.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Se escribió el volcado, pero no se pudieron restringir sus permisos al propietario (0600). Revise el archivo antes de dejarlo en el servidor.');

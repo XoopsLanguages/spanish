@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Vínculos');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Elementos');
+
+// ---- scaffolded for [spanish] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Ningún aviso de seguridad publicado afecta a una versión instalada (comprobado con Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Comprobación de avisos no disponible.');

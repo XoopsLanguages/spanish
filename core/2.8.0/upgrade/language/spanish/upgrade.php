@@ -37,3 +37,6 @@ define('_CONTINUE', 'Continuar');
 define('XOOPS_ERROR_ENCOUNTERED', 'Error');
 define('XOOPS_ERROR_SEE_BELOW', 'Consulta los mensajes a continuación.');
 define('_FILE_ACCESS_ERROR', 'No se pudo acceder al archivo %s');
+
+// ---- scaffolded for [spanish] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Mostrar/ocultar navegación');

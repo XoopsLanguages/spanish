@@ -55,3 +55,9 @@ define('_OXYGEN_HELP_3', '¿Dónde puedo encontrar más ayuda?');
 define('_OXYGEN_HELP_DESC_3', 'Si necesitas más ayuda e información para usar XOOPS, puedes visitar las <a href="modules/system/help.php">páginas de ayuda</a> del módulo del sistema o utilizar los <a href="https://xoops.org/modules/xoopspartners/" rel="external">sitios de soporte local de XOOPS</a>.');
 // 2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Paquetes de Composer');
+
+// ---- scaffolded for [spanish] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Editores');
+define('_OXYGEN_DARK_MODE', 'Modo oscuro');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Ningún aviso de seguridad publicado afecta a una versión instalada (comprobado con Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Comprobación de avisos no disponible.');

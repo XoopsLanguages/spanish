@@ -47,3 +47,8 @@ define('_BANNERS_NO_FLASH', '>Lo sentimos, los archivos Flash (.swf) ya no son c
 
 //2.7.1 backfilled translations
 define('_BANNERS_LOGGEDOUT', 'Sesión cerrada en el panel de publicidad');
+
+// ---- scaffolded for [spanish] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', '¿Cerrar sesión en el área de clientes de banners?');
+define('_BANNERS_LOGGED_OUT', 'Ha cerrado sesión en el área de clientes de banners.');
+define('_BANNERS_SEND_STATS_CONFIRM', '¿Enviar las estadísticas del banner %d a la dirección de correo electrónico de su cuenta?');

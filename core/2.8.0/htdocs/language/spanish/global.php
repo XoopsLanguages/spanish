@@ -293,3 +293,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [spanish] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Mostrar contraseña');
+define('_HIDE_PASSWORD', 'Ocultar contraseña');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'La cuenta no se guardó: no se pudo leer su nivel actual. Inténtelo de nuevo.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'La cuenta no se activó: no se pudieron olvidar sus dispositivos recordados. Inténtelo de nuevo.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'La cuenta no se guardó: otra persona cambió su nivel mientras tanto. Vuelva a cargar la cuenta e inténtelo de nuevo.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'No se pudo guardar la cuenta.');
